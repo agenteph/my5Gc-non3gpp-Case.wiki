@@ -1,0 +1,2 @@
+This wiki describe  the inter-working of untrusted non-3GPP (N3IWF) networks and the 5G Core Network (5GCN) using the non-3GPP Inter-working Function (N3IWF) in a local area network (LAN) that demonstrate the My5G Core implementation, this N3IWF acts as a gateway that support interfaces towards the 5G Core.
+The N3IWF provides a secure connection for the UE (User Equipment) accessing the 5GCN over non-3GPP access network with support for IPsec between the UE and the N3IWF (Non-3GPP Interworking Function). 
