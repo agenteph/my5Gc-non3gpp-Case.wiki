@@ -10,4 +10,4 @@ Summary / Agenda:
 * Testes no Ambiente
 * Resultados
 
-The my5G-core that we use, [click here.](my5g.github.io/).
+The my5G-core that we use, [click here.](my5g.github.io/)
