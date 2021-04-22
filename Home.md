@@ -4,7 +4,7 @@ Summary / Agenda:
 
 * [Introdução](https://github.com/agenteph/my5Gc-non3gpp-Case/wiki/Introdu%C3%A7%C3%A3o)
 * [Overview](https://github.com/agenteph/my5Gc-non3gpp-Case/wiki/Overview-do-Projeto)
-* Metodologia
+* [Methodology](https://github.com/agenteph/my5Gc-non3gpp-Case/wiki/Methodology)
 * Redes 5G > free5Gc > my5GC
 * Preparando o Ambiente
 * Testes no Ambiente
