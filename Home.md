@@ -1,4 +1,4 @@
-Non-3GPP and Unreliable Network Integration Project home page in the 5G system in a real test environment of my5G.
+Non-3GPP and Unreliable Network Integration Project home page in the 5G system in a real test environment of my5Gcore.
 
 Summary:
 
