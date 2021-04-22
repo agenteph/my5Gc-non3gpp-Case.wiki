@@ -1,0 +1,9 @@
+For this project we will use virtual machines simulating a real environment. In addition we will have the two virtual machines connecting via network (LAN) and having real IP for connectivity (we are testing via bridge mode using VirtualBox as a virtual machine manager), we can through the tests put these machines in other environments (WAN) on any computer on the internet (as long as you have VirtualBox configured with our saved virtual machine).
+
+![Methodology](https://raw.githubusercontent.com/agenteph/my5Gc-non3gpp-Case/main/docs/modelo1.png)
+
+Machine 01 uses the [my5G Core](my5g.github.io) (an initiative that makes 5G software systems accessible also to non-specialists, that is, an easy-to-understand how-to. In addition, the initiative is interested in allowing the use of 5G software systems in a wide variety of scenarios. Finally, the my5G initiative aims to create a friendly environment for students, researchers and professionals to learn and contribute to 5G software systems), the my5G uses as core base [Free5GC](https://www.free5gc.org) (which is an open source project for 5th generation mobile core networks (5G). The final objective of this project is to implement the main 5G network (5GC) defined in 3GPP Version 15 (R15) and beyond.
+
+Machine 02 uses the same base as the core above, but in this case it acts as a UE, which is the user's equipment, which in our case is a virtual machine 02. Here again we have the base of the my5g framework for a UE, [see here more details](https://github.com/my5G/my5G-non3GPP-access).
+
+So we have machine 01 and machine 02 connected via bridge mode using IP LAN (WLAN) and testing access on both. Soon we will use some tests to better involve connectivity results.
