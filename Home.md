@@ -5,9 +5,9 @@ Summary / Agenda:
 * [Introdução](https://github.com/agenteph/my5Gc-non3gpp-Case/wiki/Introdu%C3%A7%C3%A3o)
 * [Overview](https://github.com/agenteph/my5Gc-non3gpp-Case/wiki/Overview-do-Projeto)
 * [Methodology](https://github.com/agenteph/my5Gc-non3gpp-Case/wiki/Methodology)
-* Redes 5G > free5Gc > my5GC
-* Preparando o Ambiente
-* Testes no Ambiente
-* Resultados
+* Tecnologias 5G, free5Gc and my5GC.
+* Preparing the Environment
+* Tests in the Environment
+* Results
 
 The my5G-core that we use, [click here.](my5g.github.io/)
