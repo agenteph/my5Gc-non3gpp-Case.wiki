@@ -12,3 +12,16 @@ The Free5Gc
 
 ![free5gc](https://github.com/agenteph/my5Gc-non3gpp-Case/blob/main/docs/free5GC.png)
 
+he free5GC is an open-source project for 5th generation (5G) mobile core networks. The ultimate goal of this project is to implement the 5G core network (5GC) defined in 3GPP Release 15 (R15) and beyond. [For more about click here to official site.](https://www.free5gc.org/)
+
+The my5Gc - my5G Initiative
+
+<img src="https://github.com/agenteph/my5Gc-non3gpp-Case/blob/main/docs/my5Ginitiative.png" width="100px" height="100px">
+
+![my5gc](https://github.com/agenteph/my5Gc-non3gpp-Case/blob/main/docs/my5Ginitiative.png)
+
+The main objective of the my5G initiative is to make 5G software systems accessible also to non-experts. Moreover, the initiative is interested in allowing the use of 5G software systems in a large variety of scenarios. Finally, my5G initiative aims to create a friendly environment for students, researchers, and practitioners to learn about and contribute to 5G software systems. The my5G its a fork of free5g, so everything runs through the free5gc project.
+
+To read more about [see here](https://my5g.github.io/)
+Para aprender sobre veja no [curso aqui](https://github.com/LABORA-INF-UFG/SBrT2020-Minicurso1).
+
