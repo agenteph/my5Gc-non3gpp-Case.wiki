@@ -1,6 +1,6 @@
-Página inicial do Projeto de Integração de Redes não-3GPP e não confiável ao sistema 5G em um ambiente de teste real.
+Non-3GPP and Unreliable Network Integration Project home page in the 5G system in a real test environment of my5G.
 
-Summary / Agenda:
+Summary:
 
 * [Introdução](https://github.com/agenteph/my5Gc-non3gpp-Case/wiki/Introdu%C3%A7%C3%A3o)
 * [Overview](https://github.com/agenteph/my5Gc-non3gpp-Case/wiki/Overview-do-Projeto)
