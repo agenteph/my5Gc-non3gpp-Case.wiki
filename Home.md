@@ -10,4 +10,4 @@ Summary:
 * Tests in the Environment
 * Results
 
-The my5G-core that we use, [click here.](my5g.github.io/)
+The my5G-core that we use, [click here.](https://my5g.github.io/)
