@@ -1,11 +1,11 @@
 ## Recommended Environment for Machine 01 - Core.
 
-- Software (minimum) You can use actual versions like Ubuntu 20.04:
+Software (minimum) You can use actual versions like Ubuntu 20.04:
 
-     OS: Ubuntu 20.04
-     gcc 7.3.0
-     Go 1.14.4 linux/amd64
-     kernel version 5.0.0-23-generic or higher (for UPF)
+    OS: Ubuntu 20.04
+    gcc 7.3.0
+    Go 1.14.4 linux/amd64
+    kernel version 5.0.0-23-generic or higher (for UPF)
 
         Notes:  
             - You can use `uname -r` to check your current kernel version.  
@@ -68,7 +68,8 @@ Options:
   --opc             operator code
   --ike_bind_addr   address to bind UE IKE to
 
-## Installation
+## Installation on Machine 01
+
 > All steps must be run from the `/home/<user>` folder with `sudo` privileges. If you are going to customize or install as `root`, please set paths, folders and tools according to your new configuration.
 
 ### A. Pre-requisite
@@ -177,6 +178,5 @@ The goal is to validate the installation procedures in order to check if everyth
 
 Run whole core network for test if everything its ok.
 
-` cd ~/my5G-core 
- ./run.sh `
-    
+     cd ~/my5G-core 
+     ./run.sh
