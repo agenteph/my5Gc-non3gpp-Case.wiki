@@ -2,7 +2,7 @@ Non-3GPP and Unreliable Network Integration Project home page in the 5G system i
 
 Summary:
 
-* [Introdução](https://github.com/agenteph/my5Gc-non3gpp-Case/wiki/Introdu%C3%A7%C3%A3o)
+* [Introdution](https://github.com/agenteph/my5Gc-non3gpp-Case/wiki/Introdu%C3%A7%C3%A3o)
 * [Overview](https://github.com/agenteph/my5Gc-non3gpp-Case/wiki/Overview-do-Projeto)
 * [Methodology](https://github.com/agenteph/my5Gc-non3gpp-Case/wiki/Methodology)
 * [The 5G, free5Gc and the my5GC](https://github.com/agenteph/my5Gc-non3gpp-Case/wiki/The-5G,-free5Gc-and-the-my5GC)
