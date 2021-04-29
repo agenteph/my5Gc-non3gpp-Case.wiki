@@ -11,3 +11,5 @@ Summary:
 * Results
 
 The my5G-core that we use, [click here.](https://my5g.github.io/)
+
+* [Glossary](https://github.com/agenteph/my5Gc-non3gpp-Case/wiki/Glossary)
