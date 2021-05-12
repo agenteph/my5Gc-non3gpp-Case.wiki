@@ -91,16 +91,27 @@ trigger initial registration procedure
     sudo rm -rf /usr/local/go
     ```
     ```bash
-    # Install Go 1.14.4
+    # Install Go 1.14.4 in AMD64
     wget https://dl.google.com/go/go1.14.4.linux-amd64.tar.gz
     sudo tar -C /usr/local -zxvf go1.14.4.linux-amd64.tar.gz
     ```
+    ```bash
+    # Install Go 1.14.4 in i386
+    wget https://golang.org/dl/go1.14.4.linux-386.tar.gz
+    sudo tar -C /usr/local -zxvf go1.14.4.linux-386.tar.gz
+    ```
+
 
     Clean installation
     ```bash 
-    # Install Go 1.14.4
+    # Install Go 1.14.4 in AMD64
     wget https://dl.google.com/go/go1.14.4.linux-amd64.tar.gz
     sudo tar -C /usr/local -zxvf go1.14.4.linux-amd64.tar.gz
+
+    # Install Go 1.14.4 in i386
+    wget https://golang.org/dl/go1.14.4.linux-386.tar.gz
+    sudo tar -C /usr/local -zxvf go1.14.4.linux-386.tar.gz
+
     mkdir -p ~/go/{bin,pkg,src}
     echo 'export GOPATH=$HOME/go' >> ~/.bashrc
     echo 'export GOROOT=/usr/local/go' >> ~/.bashrc
